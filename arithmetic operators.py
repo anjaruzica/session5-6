@@ -1,0 +1,8 @@
+print("Arithmetic Operators")
+print("Addition 7+9=", 7+9)
+print("Subtraction 7-12=", 7-12)
+print("Multiplication 7*9=", 7*9)
+print("Division 16/4=", 16/4)
+print("Integer Division 16//4=", 16//4)
+print("Modulo Operator: 16%5=", 16%5)
+print("Power Operator: 2**4=", 2**4)
